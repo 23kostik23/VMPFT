@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна 4 - Соціальна мережа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Соціальна мережа</h1>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Створити новий пост</h2>
+            <form id="create-post-form">
+                <div class="form-group">
+                    <label for="post-user-id">ID Користувача:</label>
+                    <input type="number" id="post-user-id" value="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="post-content">Текст посту:</label>
+                    <textarea id="post-content" rows="3" placeholder="Що у вас нового?" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="post-image">Посилання на зображення (необов'язково):</label>
+                    <input type="text" id="post-image" placeholder="https://example.com/image.jpg">
+                </div>
+                <button type="submit" class="btn">Опублікувати пост</button>
+            </form>
+        </section>
+
+        <section class="card filter-section">
+            <h2>Пошук та фільтрація</h2>
+            <div class="filter-inputs">
+                <input type="text" id="search-keyword" placeholder="Пошук за текстом...">
+                <input type="number" id="filter-user-id" placeholder="Фільтр за ID автора">
+                <button id="search-btn" class="btn btn-secondary">Шукати</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Пости:</h2>
+            <div id="posts-feed">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
